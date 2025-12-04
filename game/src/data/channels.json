@@ -1,0 +1,207 @@
+[
+  {
+    "id": "chn_social_media",
+    "type": "channel",
+    "name": "Социальные сети",
+    "description": "TikTok, Instagram, Twitter. Высокая вирусность, низкий контроль.",
+    "virality": 10,
+    "reach": 9,
+    "credibility": 4,
+    "cost": { "budget": 1, "time": 1, "trust": 0 },
+    "effect": "x2 вирусность, но сложно контролировать нарратив",
+    "synergies": [
+      { "withCard": "aud_youth_18_25", "bonus": 3 },
+      { "withCard": "trg_outrage", "bonus": 3 },
+      { "withCard": "aud_students", "bonus": 2 },
+      { "withCard": "trg_entertainment", "bonus": 2 },
+      { "withCard": "nar_conspiracy", "bonus": 3 }
+    ],
+    "specialAbility": "Вирусный эффект: шанс +50% внимания"
+  },
+  {
+    "id": "chn_state_tv",
+    "type": "channel",
+    "name": "Государственное ТВ",
+    "description": "Федеральные телеканалы. Высокий охват, контролируемый нарратив.",
+    "virality": 3,
+    "reach": 10,
+    "credibility": 6,
+    "cost": { "budget": 4, "time": 2, "trust": 0 },
+    "effect": "Широкий охват, особенно среди пожилых",
+    "synergies": [
+      { "withCard": "aud_retirees_60", "bonus": 2 },
+      { "withCard": "nar_enemy_at_gates", "bonus": 2 },
+      { "withCard": "trg_nostalgia", "bonus": 2 },
+      { "withCard": "nar_security_first", "bonus": 2 }
+    ],
+    "specialAbility": "Долгосрочное воздействие (+1 раунд к кампании)"
+  },
+  {
+    "id": "chn_news",
+    "type": "channel",
+    "name": "Новостные агентства",
+    "description": "Независимые СМИ, информагентства. Умеренная достоверность.",
+    "virality": 5,
+    "reach": 8,
+    "credibility": 7,
+    "cost": { "budget": 3, "time": 2, "trust": 0 },
+    "effect": "Баланс охвата и доверия",
+    "synergies": [
+      { "withCard": "aud_middle_class", "bonus": 2 },
+      { "withCard": "trg_fear", "bonus": 2 },
+      { "withCard": "trg_economic_anxiety", "bonus": 2 },
+      { "withCard": "nar_stability", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "chn_corporate_media",
+    "type": "channel",
+    "name": "Корпоративные СМИ",
+    "description": "Forbes, Bloomberg, деловая пресса. Престижно, но узкая аудитория.",
+    "virality": 4,
+    "reach": 5,
+    "credibility": 8,
+    "cost": { "budget": 4, "time": 2, "trust": 0 },
+    "effect": "Влияние на элиты и лиц принятия решений",
+    "synergies": [
+      { "withCard": "aud_business_elite", "bonus": 3 },
+      { "withCard": "nar_prosperity", "bonus": 2 },
+      { "withCard": "nar_free_market", "bonus": 2 }
+    ],
+    "specialAbility": "Влияние на лиц, принимающих решения (бонус к ресурсам)"
+  },
+  {
+    "id": "chn_grassroots",
+    "type": "channel",
+    "name": "Низовые сети",
+    "description": "Активисты, местные организаторы, person-to-person. Медленно, но глубоко.",
+    "virality": 2,
+    "reach": 4,
+    "credibility": 9,
+    "cost": { "budget": 1, "time": 4, "trust": 0 },
+    "effect": "Глубокое убеждение, высокая лояльность",
+    "synergies": [
+      { "withCard": "aud_workers", "bonus": 2 },
+      { "withCard": "nar_people_power", "bonus": 3 },
+      { "withCard": "aud_minorities", "bonus": 2 },
+      { "withCard": "nar_representation", "bonus": 2 },
+      { "withCard": "nar_grassroots_democracy", "bonus": 3 }
+    ],
+    "specialAbility": "Длительность +2 раунда (устойчивая поддержка)"
+  },
+  {
+    "id": "chn_expert_opinion",
+    "type": "channel",
+    "name": "Экспертное мнение",
+    "description": "Научные публикации, аналитические центры, академии.",
+    "virality": 2,
+    "reach": 3,
+    "credibility": 10,
+    "cost": { "budget": 3, "time": 4, "trust": 0 },
+    "effect": "Максимальное доверие, минимальный охват",
+    "synergies": [
+      { "withCard": "trg_expertise", "bonus": 2 },
+      { "withCard": "aud_intellectuals", "bonus": 2 },
+      { "withCard": "nar_expertise", "bonus": 2 },
+      { "withCard": "nar_science", "bonus": 2 }
+    ],
+    "specialAbility": "Иммунитет к фейк-ньюс (нельзя опровергнуть)"
+  },
+  {
+    "id": "chn_entertainment",
+    "type": "channel",
+    "name": "Развлекательные шоу",
+    "description": "Ток-шоу, сериалы, музыка. Политика через культуру.",
+    "virality": 8,
+    "reach": 9,
+    "credibility": 3,
+    "cost": { "budget": 3, "time": 2, "trust": 0 },
+    "effect": "Широкий охват, но поверхностное воздействие",
+    "synergies": [
+      { "withCard": "trg_entertainment", "bonus": 3 },
+      { "withCard": "aud_apathetic", "bonus": 3 },
+      { "withCard": "aud_youth_18_25", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "chn_community_leaders",
+    "type": "channel",
+    "name": "Лидеры мнений",
+    "description": "Священники, учителя, местные авторитеты. Высокое доверие в сообществах.",
+    "virality": 3,
+    "reach": 5,
+    "credibility": 9,
+    "cost": { "budget": 2, "time": 3, "trust": 0 },
+    "effect": "Влияние через авторитет в малых группах",
+    "synergies": [
+      { "withCard": "aud_religious", "bonus": 3 },
+      { "withCard": "aud_rural", "bonus": 3 },
+      { "withCard": "nar_moral_values", "bonus": 2 },
+      { "withCard": "nar_tradition", "bonus": 2 }
+    ],
+    "specialAbility": "Доверие сообщества (+2 к лояльности)"
+  },
+  {
+    "id": "chn_influencers",
+    "type": "channel",
+    "name": "Инфлюенсеры",
+    "description": "YouTube-блогеры, подкастеры, микро-знаменитости.",
+    "virality": 9,
+    "reach": 7,
+    "credibility": 5,
+    "cost": { "budget": 2, "time": 1, "trust": 0 },
+    "effect": "Парасоциальные отношения создают доверие",
+    "synergies": [
+      { "withCard": "aud_youth_18_25", "bonus": 2 },
+      { "withCard": "chn_social_media", "bonus": 2 },
+      { "withCard": "trg_curiosity", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "chn_memes",
+    "type": "channel",
+    "name": "Мемы и вирусный контент",
+    "description": "Юмор, визуальные образы, легко распространяются.",
+    "virality": 10,
+    "reach": 8,
+    "credibility": 2,
+    "cost": { "budget": 1, "time": 1, "trust": 0 },
+    "effect": "Максимальная вирусность, минимальная глубина",
+    "synergies": [
+      { "withCard": "chn_social_media", "bonus": 3 },
+      { "withCard": "aud_youth_18_25", "bonus": 2 },
+      { "withCard": "trg_outrage", "bonus": 2 }
+    ],
+    "specialAbility": "Вирусность x3, но эффект -1 раунд"
+  },
+  {
+    "id": "chn_local_media",
+    "type": "channel",
+    "name": "Местные СМИ",
+    "description": "Районные газеты, локальное радио. Доверие и близость.",
+    "virality": 2,
+    "reach": 5,
+    "credibility": 8,
+    "cost": { "budget": 1, "time": 2, "trust": 0 },
+    "effect": "Эффективны в малых сообществах",
+    "synergies": [
+      { "withCard": "aud_rural", "bonus": 3 },
+      { "withCard": "chn_community_leaders", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "chn_paid_ads",
+    "type": "channel",
+    "name": "Платная реклама",
+    "description": "Таргетированная реклама в интернете и на ТВ.",
+    "virality": 4,
+    "reach": 10,
+    "credibility": 3,
+    "cost": { "budget": 5, "time": 1, "trust": 0 },
+    "effect": "Максимальный охват за деньги, но низкое доверие",
+    "synergies": [
+      { "withCard": "aud_business_elite", "bonus": 2 }
+    ],
+    "specialAbility": "Можно потратить дополнительный бюджет для +3 охвата"
+  }
+]

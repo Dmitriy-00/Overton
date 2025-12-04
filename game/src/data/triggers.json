@@ -1,0 +1,207 @@
+[
+  {
+    "id": "trg_fear",
+    "type": "trigger",
+    "name": "Страх потери безопасности",
+    "description": "Активация экзистенциальной тревоги. Один из самых сильных триггеров.",
+    "strength": 8,
+    "speed": 8,
+    "ethicalCost": 4,
+    "cost": { "budget": 2, "time": 1, "trust": 0 },
+    "effect": "+4 внимания при успехе, но -1 доверие",
+    "synergies": [
+      { "withCard": "nar_enemy_at_gates", "bonus": 3 },
+      { "withCard": "aud_retirees_60", "bonus": 2 },
+      { "withCard": "aud_middle_class", "bonus": 3 },
+      { "withCard": "chn_news", "bonus": 2 }
+    ],
+    "antiSynergies": [
+      { "withCard": "trg_hope", "penalty": 2 }
+    ]
+  },
+  {
+    "id": "trg_hope",
+    "type": "trigger",
+    "name": "Надежда на будущее",
+    "description": "Апелляция к мечтам и амбициям. Вдохновляет, но требует конкретики.",
+    "strength": 6,
+    "speed": 5,
+    "ethicalCost": 1,
+    "cost": { "budget": 2, "time": 2, "trust": 0 },
+    "effect": "+3 внимания, +1 доверие если подкреплено действиями",
+    "synergies": [
+      { "withCard": "nar_revolution", "bonus": 3 },
+      { "withCard": "aud_youth_18_25", "bonus": 2 },
+      { "withCard": "aud_students", "bonus": 2 },
+      { "withCard": "nar_innovation", "bonus": 2 }
+    ],
+    "antiSynergies": [
+      { "withCard": "trg_fear", "penalty": 2 }
+    ]
+  },
+  {
+    "id": "trg_outrage",
+    "type": "trigger",
+    "name": "Праведный гнев",
+    "description": "Возмущение несправедливостью. Мощный мобилизатор, но непредсказуемый.",
+    "strength": 9,
+    "speed": 9,
+    "ethicalCost": 3,
+    "cost": { "budget": 1, "time": 1, "trust": 1 },
+    "effect": "+5 внимания немедленно, но -1 контроль над нарративом",
+    "synergies": [
+      { "withCard": "aud_youth_18_25", "bonus": 3 },
+      { "withCard": "aud_workers", "bonus": 2 },
+      { "withCard": "trg_injustice", "bonus": 2 },
+      { "withCard": "chn_social_media", "bonus": 3 }
+    ]
+  },
+  {
+    "id": "trg_nostalgia",
+    "type": "trigger",
+    "name": "Ностальгия по прошлому",
+    "description": "Идеализация 'золотого века'. Эффективна для старших поколений.",
+    "strength": 7,
+    "speed": 5,
+    "ethicalCost": 2,
+    "cost": { "budget": 1, "time": 2, "trust": 0 },
+    "effect": "+3 внимания, особенно эффективна с пожилыми",
+    "synergies": [
+      { "withCard": "aud_retirees_60", "bonus": 3 },
+      { "withCard": "nar_golden_past", "bonus": 3 },
+      { "withCard": "aud_rural", "bonus": 2 },
+      { "withCard": "chn_state_tv", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "trg_identity",
+    "type": "trigger",
+    "name": "Идентичность и принадлежность",
+    "description": "Активация группового сознания 'мы vs они'. Создаёт сильную лояльность.",
+    "strength": 8,
+    "speed": 6,
+    "ethicalCost": 3,
+    "cost": { "budget": 2, "time": 2, "trust": 0 },
+    "effect": "+4 внимания, усиливает групповую лояльность",
+    "synergies": [
+      { "withCard": "nar_us_vs_them", "bonus": 4 },
+      { "withCard": "aud_minorities", "bonus": 2 },
+      { "withCard": "aud_students", "bonus": 2 },
+      { "withCard": "nar_representation", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "trg_economic_anxiety",
+    "type": "trigger",
+    "name": "Экономическая тревога",
+    "description": "Страх потери дохода, работы, статуса. Универсальный триггер.",
+    "strength": 8,
+    "speed": 7,
+    "ethicalCost": 2,
+    "cost": { "budget": 2, "time": 1, "trust": 0 },
+    "effect": "+4 внимания, крит. эффективность для среднего класса",
+    "synergies": [
+      { "withCard": "aud_middle_class", "bonus": 3 },
+      { "withCard": "aud_workers", "bonus": 2 },
+      { "withCard": "nar_scapegoat", "bonus": 2 },
+      { "withCard": "chn_news", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "trg_injustice",
+    "type": "trigger",
+    "name": "Чувство несправедливости",
+    "description": "Восприятие системной дискриминации. Мобилизует маргинализованные группы.",
+    "strength": 7,
+    "speed": 6,
+    "ethicalCost": 1,
+    "cost": { "budget": 1, "time": 2, "trust": 0 },
+    "effect": "+3 внимания, бонус для меньшинств и рабочих",
+    "synergies": [
+      { "withCard": "aud_minorities", "bonus": 3 },
+      { "withCard": "aud_workers", "bonus": 3 },
+      { "withCard": "nar_representation", "bonus": 2 },
+      { "withCard": "trg_outrage", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "trg_entertainment",
+    "type": "trigger",
+    "name": "Развлечение и отвлечение",
+    "description": "Не информировать, а развлекать. Низкая этическая цена, но поверхностный эффект.",
+    "strength": 5,
+    "speed": 8,
+    "ethicalCost": 1,
+    "cost": { "budget": 2, "time": 1, "trust": 0 },
+    "effect": "+2 внимания, легко забывается",
+    "synergies": [
+      { "withCard": "aud_apathetic", "bonus": 3 },
+      { "withCard": "chn_entertainment", "bonus": 3 },
+      { "withCard": "chn_social_media", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "trg_expertise",
+    "type": "trigger",
+    "name": "Авторитет эксперта",
+    "description": "Апелляция к научной или профессиональной компетенции.",
+    "strength": 6,
+    "speed": 4,
+    "ethicalCost": 0,
+    "cost": { "budget": 3, "time": 3, "trust": 0 },
+    "effect": "+3 внимания, высокое доверие",
+    "synergies": [
+      { "withCard": "aud_intellectuals", "bonus": 3 },
+      { "withCard": "nar_expertise", "bonus": 3 },
+      { "withCard": "nar_science", "bonus": 2 },
+      { "withCard": "chn_expert_opinion", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "trg_curiosity",
+    "type": "trigger",
+    "name": "Любопытство и тайна",
+    "description": "Интрига, неизвестность, желание узнать больше.",
+    "strength": 5,
+    "speed": 6,
+    "ethicalCost": 1,
+    "cost": { "budget": 1, "time": 2, "trust": 0 },
+    "effect": "+2 внимания, вовлечение длится дольше",
+    "synergies": [
+      { "withCard": "nar_conspiracy", "bonus": 3 },
+      { "withCard": "chn_social_media", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "trg_moral_superiority",
+    "type": "trigger",
+    "name": "Моральное превосходство",
+    "description": "Мы правы, они аморальны. Укрепляет внутригрупповую солидарность.",
+    "strength": 7,
+    "speed": 6,
+    "ethicalCost": 3,
+    "cost": { "budget": 2, "time": 2, "trust": 0 },
+    "effect": "+3 внимания, поляризация +2",
+    "synergies": [
+      { "withCard": "aud_religious", "bonus": 2 },
+      { "withCard": "nar_moral_values", "bonus": 3 },
+      { "withCard": "nar_us_vs_them", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "trg_greed",
+    "type": "trigger",
+    "name": "Личная выгода",
+    "description": "Апелляция к эгоизму и материальным интересам.",
+    "strength": 6,
+    "speed": 7,
+    "ethicalCost": 2,
+    "cost": { "budget": 3, "time": 1, "trust": 1 },
+    "effect": "+3 внимания, работает с прагматиками",
+    "synergies": [
+      { "withCard": "aud_business_elite", "bonus": 3 },
+      { "withCard": "nar_prosperity", "bonus": 2 },
+      { "withCard": "nar_free_market", "bonus": 2 }
+    ]
+  }
+]
