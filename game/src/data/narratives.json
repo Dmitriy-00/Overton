@@ -1,0 +1,334 @@
+[
+  {
+    "id": "nar_enemy_at_gates",
+    "type": "narrative",
+    "name": "Враг у ворот",
+    "description": "Внешняя угроза, которая требует единства и жертв.",
+    "strength": 8,
+    "durability": 7,
+    "verifiability": 3,
+    "ethicalCost": 5,
+    "cost": { "budget": 2, "time": 2, "trust": 2 },
+    "effect": "Сильная мобилизация, но требует постоянной эскалации",
+    "synergies": [
+      { "withCard": "trg_fear", "bonus": 3 },
+      { "withCard": "aud_middle_class", "bonus": 2 },
+      { "withCard": "chn_state_tv", "bonus": 2 }
+    ],
+    "specialAbility": "Подавляет внутренние конфликты на 1 раунд"
+  },
+  {
+    "id": "nar_golden_past",
+    "type": "narrative",
+    "name": "Золотое прошлое",
+    "description": "Раньше было лучше, нужно вернуться к традициям.",
+    "strength": 6,
+    "durability": 8,
+    "verifiability": 2,
+    "ethicalCost": 3,
+    "cost": { "budget": 1, "time": 2, "trust": 1 },
+    "effect": "Долгосрочная эффективность, особенно среди пожилых",
+    "synergies": [
+      { "withCard": "trg_nostalgia", "bonus": 3 },
+      { "withCard": "aud_retirees_60", "bonus": 3 },
+      { "withCard": "aud_rural", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "nar_revolution",
+    "type": "narrative",
+    "name": "Революция и перемены",
+    "description": "Система сломана, нужны радикальные изменения.",
+    "strength": 9,
+    "durability": 4,
+    "verifiability": 4,
+    "ethicalCost": 4,
+    "cost": { "budget": 2, "time": 2, "trust": 2 },
+    "effect": "Мощная, но краткосрочная мобилизация",
+    "synergies": [
+      { "withCard": "trg_hope", "bonus": 3 },
+      { "withCard": "aud_youth_18_25", "bonus": 2 },
+      { "withCard": "aud_students", "bonus": 3 },
+      { "withCard": "trg_outrage", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "nar_stability",
+    "type": "narrative",
+    "name": "Стабильность и порядок",
+    "description": "Главное - не раскачивать лодку, сохранять status quo.",
+    "strength": 6,
+    "durability": 9,
+    "verifiability": 5,
+    "ethicalCost": 2,
+    "cost": { "budget": 2, "time": 2, "trust": 0 },
+    "effect": "Медленная, но устойчивая поддержка",
+    "synergies": [
+      { "withCard": "aud_middle_class", "bonus": 2 },
+      { "withCard": "aud_business_elite", "bonus": 2 },
+      { "withCard": "chn_news", "bonus": 2 }
+    ],
+    "antiSynergies": [
+      { "withCard": "nar_revolution", "penalty": 3 }
+    ]
+  },
+  {
+    "id": "nar_expertise",
+    "type": "narrative",
+    "name": "Доверяйте экспертам",
+    "description": "Специалисты знают лучше, следуйте науке и опыту.",
+    "strength": 5,
+    "durability": 7,
+    "verifiability": 9,
+    "ethicalCost": 0,
+    "cost": { "budget": 3, "time": 3, "trust": 0 },
+    "effect": "Медленное убеждение, но высокое доверие",
+    "synergies": [
+      { "withCard": "trg_expertise", "bonus": 3 },
+      { "withCard": "aud_intellectuals", "bonus": 3 },
+      { "withCard": "chn_expert_opinion", "bonus": 2 }
+    ],
+    "antiSynergies": [
+      { "withCard": "nar_conspiracy", "penalty": 4 }
+    ]
+  },
+  {
+    "id": "nar_conspiracy",
+    "type": "narrative",
+    "name": "Теория заговора",
+    "description": "Скрытые силы манипулируют событиями. Мы раскрываем правду!",
+    "strength": 8,
+    "durability": 6,
+    "verifiability": 1,
+    "ethicalCost": 6,
+    "cost": { "budget": 1, "time": 1, "trust": 3 },
+    "effect": "Высокая вирусность, но разрушает доверие",
+    "synergies": [
+      { "withCard": "trg_curiosity", "bonus": 3 },
+      { "withCard": "chn_social_media", "bonus": 3 }
+    ],
+    "antiSynergies": [
+      { "withCard": "nar_expertise", "penalty": 4 },
+      { "withCard": "aud_intellectuals", "penalty": 3 }
+    ],
+    "specialAbility": "-2 доверие, но +5 к вирусности"
+  },
+  {
+    "id": "nar_us_vs_them",
+    "type": "narrative",
+    "name": "Мы против них",
+    "description": "Чёткое разделение на своих и чужих. Поляризация.",
+    "strength": 9,
+    "durability": 7,
+    "verifiability": 2,
+    "ethicalCost": 7,
+    "cost": { "budget": 2, "time": 1, "trust": 2 },
+    "effect": "Крайне эффективна для мобилизации, но токсична",
+    "synergies": [
+      { "withCard": "trg_identity", "bonus": 4 },
+      { "withCard": "nar_enemy_at_gates", "bonus": 2 },
+      { "withCard": "aud_rural", "bonus": 2 },
+      { "withCard": "trg_moral_superiority", "bonus": 2 }
+    ],
+    "specialAbility": "Поляризация +3 (усиливает конфликт)"
+  },
+  {
+    "id": "nar_prosperity",
+    "type": "narrative",
+    "name": "Всеобщее процветание",
+    "description": "Экономический рост поднимет всех. Прилив поднимает все лодки.",
+    "strength": 6,
+    "durability": 6,
+    "verifiability": 6,
+    "ethicalCost": 2,
+    "cost": { "budget": 3, "time": 2, "trust": 0 },
+    "effect": "Универсально позитивная, но требует доказательств",
+    "synergies": [
+      { "withCard": "aud_business_elite", "bonus": 3 },
+      { "withCard": "trg_greed", "bonus": 2 },
+      { "withCard": "nar_free_market", "bonus": 2 },
+      { "withCard": "chn_corporate_media", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "nar_people_power",
+    "type": "narrative",
+    "name": "Сила народа",
+    "description": "Коллективное действие рядовых граждан может изменить систему.",
+    "strength": 7,
+    "durability": 5,
+    "verifiability": 5,
+    "ethicalCost": 1,
+    "cost": { "budget": 1, "time": 2, "trust": 0 },
+    "effect": "Вдохновляет низовую мобилизацию",
+    "synergies": [
+      { "withCard": "aud_workers", "bonus": 2 },
+      { "withCard": "aud_students", "bonus": 2 },
+      { "withCard": "chn_grassroots", "bonus": 3 },
+      { "withCard": "trg_hope", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "nar_scapegoat",
+    "type": "narrative",
+    "name": "Козёл отпущения",
+    "description": "Все проблемы из-за ЭТОЙ группы. Простое объяснение сложных проблем.",
+    "strength": 9,
+    "durability": 6,
+    "verifiability": 1,
+    "ethicalCost": 9,
+    "cost": { "budget": 1, "time": 1, "trust": 3 },
+    "effect": "Крайне эффективна, но морально разрушительна",
+    "synergies": [
+      { "withCard": "trg_economic_anxiety", "bonus": 2 },
+      { "withCard": "nar_us_vs_them", "bonus": 3 },
+      { "withCard": "trg_fear", "bonus": 2 }
+    ],
+    "specialAbility": "Немедленный эффект, но -3 доверие"
+  },
+  {
+    "id": "nar_moral_values",
+    "type": "narrative",
+    "name": "Традиционные ценности",
+    "description": "Моральный упадок угрожает обществу. Вернёмся к основам.",
+    "strength": 7,
+    "durability": 8,
+    "verifiability": 2,
+    "ethicalCost": 3,
+    "cost": { "budget": 2, "time": 2, "trust": 1 },
+    "effect": "Сильна среди консервативных групп",
+    "synergies": [
+      { "withCard": "aud_religious", "bonus": 3 },
+      { "withCard": "trg_moral_superiority", "bonus": 3 },
+      { "withCard": "aud_retirees_60", "bonus": 2 },
+      { "withCard": "chn_community_leaders", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "nar_innovation",
+    "type": "narrative",
+    "name": "Инновации и прогресс",
+    "description": "Технологии и креативность решат наши проблемы.",
+    "strength": 6,
+    "durability": 6,
+    "verifiability": 7,
+    "ethicalCost": 1,
+    "cost": { "budget": 3, "time": 2, "trust": 0 },
+    "effect": "Привлекает образованные и молодые группы",
+    "synergies": [
+      { "withCard": "aud_tech_workers", "bonus": 3 },
+      { "withCard": "trg_hope", "bonus": 2 },
+      { "withCard": "chn_social_media", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "nar_representation",
+    "type": "narrative",
+    "name": "Представительство и голос",
+    "description": "Каждая группа заслуживает быть услышанной.",
+    "strength": 6,
+    "durability": 7,
+    "verifiability": 6,
+    "ethicalCost": 1,
+    "cost": { "budget": 2, "time": 2, "trust": 0 },
+    "effect": "Мобилизует маргинализованные группы",
+    "synergies": [
+      { "withCard": "aud_minorities", "bonus": 3 },
+      { "withCard": "trg_injustice", "bonus": 2 },
+      { "withCard": "trg_identity", "bonus": 2 },
+      { "withCard": "chn_grassroots", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "nar_free_market",
+    "type": "narrative",
+    "name": "Свободный рынок",
+    "description": "Минимум регулирования, максимум свободы. Рынок сам разберётся.",
+    "strength": 5,
+    "durability": 7,
+    "verifiability": 5,
+    "ethicalCost": 2,
+    "cost": { "budget": 2, "time": 2, "trust": 0 },
+    "effect": "Эффективна для элит и либертарианцев",
+    "synergies": [
+      { "withCard": "aud_business_elite", "bonus": 2 },
+      { "withCard": "aud_tech_workers", "bonus": 2 },
+      { "withCard": "trg_greed", "bonus": 2 },
+      { "withCard": "chn_corporate_media", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "nar_science",
+    "type": "narrative",
+    "name": "Научный подход",
+    "description": "Данные, факты, доказательства. Рациональное решение проблем.",
+    "strength": 5,
+    "durability": 9,
+    "verifiability": 10,
+    "ethicalCost": 0,
+    "cost": { "budget": 3, "time": 3, "trust": 0 },
+    "effect": "Медленная, но очень надёжная",
+    "synergies": [
+      { "withCard": "trg_expertise", "bonus": 2 },
+      { "withCard": "aud_intellectuals", "bonus": 2 },
+      { "withCard": "nar_expertise", "bonus": 2 },
+      { "withCard": "chn_expert_opinion", "bonus": 2 }
+    ],
+    "specialAbility": "Иммунитет к опровержению (высокая верифицируемость)"
+  },
+  {
+    "id": "nar_tradition",
+    "type": "narrative",
+    "name": "Уважение традиций",
+    "description": "То, что работало веками, не нужно менять.",
+    "strength": 6,
+    "durability": 9,
+    "verifiability": 4,
+    "ethicalCost": 2,
+    "cost": { "budget": 1, "time": 2, "trust": 0 },
+    "effect": "Консервативная стабильность",
+    "synergies": [
+      { "withCard": "aud_rural", "bonus": 2 },
+      { "withCard": "aud_religious", "bonus": 2 },
+      { "withCard": "nar_golden_past", "bonus": 2 }
+    ],
+    "antiSynergies": [
+      { "withCard": "nar_innovation", "penalty": 2 },
+      { "withCard": "aud_tech_workers", "penalty": 2 }
+    ]
+  },
+  {
+    "id": "nar_grassroots_democracy",
+    "type": "narrative",
+    "name": "Низовая демократия",
+    "description": "Решения должны приниматься снизу вверх, а не наоборот.",
+    "strength": 6,
+    "durability": 6,
+    "verifiability": 6,
+    "ethicalCost": 1,
+    "cost": { "budget": 1, "time": 3, "trust": 0 },
+    "effect": "Медленная организация, но устойчивая",
+    "synergies": [
+      { "withCard": "nar_people_power", "bonus": 2 },
+      { "withCard": "chn_grassroots", "bonus": 3 },
+      { "withCard": "aud_workers", "bonus": 2 }
+    ]
+  },
+  {
+    "id": "nar_security_first",
+    "type": "narrative",
+    "name": "Безопасность превыше всего",
+    "description": "Готовы пожертвовать свободой ради защиты.",
+    "strength": 7,
+    "durability": 7,
+    "verifiability": 4,
+    "ethicalCost": 4,
+    "cost": { "budget": 2, "time": 2, "trust": 1 },
+    "effect": "Оправдывает авторитарные меры",
+    "synergies": [
+      { "withCard": "trg_fear", "bonus": 3 },
+      { "withCard": "nar_enemy_at_gates", "bonus": 3 },
+      { "withCard": "chn_state_tv", "bonus": 2 }
+    ]
+  }
+]

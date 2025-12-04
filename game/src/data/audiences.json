@@ -1,0 +1,279 @@
+[
+  {
+    "id": "aud_youth_18_25",
+    "type": "audience",
+    "name": "Молодёжь 18-25",
+    "description": "Идеалистичны, эмоциональны, активны в соцсетях. Ищут перемен и справедливости.",
+    "size": 8,
+    "engagement": 8,
+    "loyalty": 4,
+    "cost": { "budget": 2, "time": 1, "trust": 0 },
+    "synergies": [
+      { "withCard": "trg_hope", "bonus": 2 },
+      { "withCard": "trg_outrage", "bonus": 3 },
+      { "withCard": "chn_social_media", "bonus": 3 },
+      { "withCard": "nar_revolution", "bonus": 2 }
+    ],
+    "vulnerabilities": {
+      "idealism": 2,
+      "fomo": 2,
+      "emotionality": 1
+    },
+    "effect": "Высокое вовлечение в соцсетях, но низкая долгосрочная лояльность",
+    "specialAbility": "Вирусный эффект x2 в соцсетях"
+  },
+  {
+    "id": "aud_retirees_60",
+    "type": "audience",
+    "name": "Пенсионеры 60+",
+    "description": "Консервативны, ностальгируют по прошлому, доверяют традиционным СМИ.",
+    "size": 6,
+    "engagement": 5,
+    "loyalty": 10,
+    "cost": { "budget": 1, "time": 2, "trust": 0 },
+    "synergies": [
+      { "withCard": "nar_golden_past", "bonus": 3 },
+      { "withCard": "trg_fear", "bonus": 2 },
+      { "withCard": "chn_state_tv", "bonus": 2 },
+      { "withCard": "trg_nostalgia", "bonus": 3 }
+    ],
+    "vulnerabilities": {
+      "nostalgia": 3,
+      "fear_of_change": 2,
+      "tv_trust": 2
+    },
+    "effect": "Медленно убеждаются, но крайне лояльны",
+    "specialAbility": "Долгосрочная лояльность (+1 раунд к кампаниям)"
+  },
+  {
+    "id": "aud_middle_class",
+    "type": "audience",
+    "name": "Средний класс 30-45",
+    "description": "Прагматичны, заботятся о стабильности и благополучии семьи.",
+    "size": 9,
+    "engagement": 6,
+    "loyalty": 7,
+    "cost": { "budget": 2, "time": 2, "trust": 0 },
+    "synergies": [
+      { "withCard": "trg_fear", "bonus": 3 },
+      { "withCard": "nar_stability", "bonus": 2 },
+      { "withCard": "chn_news", "bonus": 2 },
+      { "withCard": "trg_economic_anxiety", "bonus": 3 }
+    ],
+    "vulnerabilities": {
+      "economic_anxiety": 3,
+      "status_threat": 2,
+      "safety_concerns": 2
+    },
+    "effect": "Чувствительны к экономическим аргументам",
+    "specialAbility": "Эффективность x1.5 при экономической угрозе"
+  },
+  {
+    "id": "aud_intellectuals",
+    "type": "audience",
+    "name": "Интеллектуалы",
+    "description": "Образованные, критически мыслящие, ценят доказательства и логику.",
+    "size": 4,
+    "engagement": 7,
+    "loyalty": 8,
+    "cost": { "budget": 3, "time": 3, "trust": 1 },
+    "synergies": [
+      { "withCard": "nar_expertise", "bonus": 3 },
+      { "withCard": "chn_expert_opinion", "bonus": 2 },
+      { "withCard": "nar_science", "bonus": 2 }
+    ],
+    "antiSynergies": [
+      { "withCard": "nar_conspiracy", "penalty": 3 },
+      { "withCard": "trg_fear", "penalty": 2 }
+    ],
+    "vulnerabilities": {
+      "authority_bias": 2,
+      "status_quo_bias": 1
+    },
+    "effect": "Трудно убедить, но их поддержка весома",
+    "specialAbility": "Иммунитет к низкокачественным нарративам"
+  },
+  {
+    "id": "aud_workers",
+    "type": "audience",
+    "name": "Рабочий класс",
+    "description": "Трудолюбивы, ощущают несправедливость системы, ищут конкретные решения.",
+    "size": 8,
+    "engagement": 7,
+    "loyalty": 6,
+    "cost": { "budget": 1, "time": 2, "trust": 0 },
+    "synergies": [
+      { "withCard": "trg_injustice", "bonus": 3 },
+      { "withCard": "nar_people_power", "bonus": 2 },
+      { "withCard": "trg_outrage", "bonus": 2 },
+      { "withCard": "chn_grassroots", "bonus": 2 }
+    ],
+    "vulnerabilities": {
+      "economic_desperation": 3,
+      "anti_elite_sentiment": 2,
+      "us_vs_them": 2
+    },
+    "effect": "Сильно реагируют на классовые нарративы",
+    "specialAbility": "Бонус +2 к кампаниям против элит"
+  },
+  {
+    "id": "aud_business_elite",
+    "type": "audience",
+    "name": "Бизнес-элита",
+    "description": "Влиятельны, рациональны, защищают свои интересы и status quo.",
+    "size": 3,
+    "engagement": 9,
+    "loyalty": 9,
+    "cost": { "budget": 4, "time": 2, "trust": 1 },
+    "synergies": [
+      { "withCard": "nar_prosperity", "bonus": 3 },
+      { "withCard": "chn_corporate_media", "bonus": 3 },
+      { "withCard": "nar_free_market", "bonus": 2 }
+    ],
+    "vulnerabilities": {
+      "profit_motive": 3,
+      "reputation_risk": 2
+    },
+    "effect": "Малочисленны, но обладают огромным влиянием",
+    "specialAbility": "Умножает бюджет следующей кампании x2"
+  },
+  {
+    "id": "aud_students",
+    "type": "audience",
+    "name": "Студенты",
+    "description": "Энергичны, открыты новым идеям, готовы к активным действиям.",
+    "size": 6,
+    "engagement": 9,
+    "loyalty": 5,
+    "cost": { "budget": 1, "time": 1, "trust": 0 },
+    "synergies": [
+      { "withCard": "trg_hope", "bonus": 2 },
+      { "withCard": "nar_revolution", "bonus": 3 },
+      { "withCard": "chn_social_media", "bonus": 2 },
+      { "withCard": "trg_identity", "bonus": 2 }
+    ],
+    "vulnerabilities": {
+      "idealism": 3,
+      "peer_pressure": 2,
+      "identity_seeking": 2
+    },
+    "effect": "Высокая мобилизация, но нестабильная поддержка",
+    "specialAbility": "Может организовать протесты (эффект на следующий раунд)"
+  },
+  {
+    "id": "aud_religious",
+    "type": "audience",
+    "name": "Религиозные общины",
+    "description": "Сплочённые, моральные ценности важнее прагматизма, доверяют лидерам.",
+    "size": 7,
+    "engagement": 8,
+    "loyalty": 10,
+    "cost": { "budget": 1, "time": 2, "trust": 1 },
+    "synergies": [
+      { "withCard": "nar_moral_values", "bonus": 3 },
+      { "withCard": "trg_fear", "bonus": 2 },
+      { "withCard": "chn_community_leaders", "bonus": 3 }
+    ],
+    "vulnerabilities": {
+      "moral_panic": 3,
+      "authority_of_leaders": 2,
+      "tradition": 2
+    },
+    "effect": "Очень лояльны, если убедить духовных лидеров",
+    "specialAbility": "Распространение через доверенных лидеров (+2 к силе)"
+  },
+  {
+    "id": "aud_rural",
+    "type": "audience",
+    "name": "Сельские жители",
+    "description": "Консервативны, ценят традиции и местную идентичность, недоверие к городским элитам.",
+    "size": 7,
+    "engagement": 5,
+    "loyalty": 8,
+    "cost": { "budget": 1, "time": 2, "trust": 0 },
+    "synergies": [
+      { "withCard": "nar_tradition", "bonus": 2 },
+      { "withCard": "trg_nostalgia", "bonus": 2 },
+      { "withCard": "chn_local_media", "bonus": 3 },
+      { "withCard": "nar_us_vs_them", "bonus": 2 }
+    ],
+    "vulnerabilities": {
+      "urban_elite_distrust": 3,
+      "tradition_threat": 2,
+      "isolation": 1
+    },
+    "effect": "Медленно реагируют, но стабильно лояльны",
+    "specialAbility": "Сопротивление городским нарративам"
+  },
+  {
+    "id": "aud_minorities",
+    "type": "audience",
+    "name": "Этнические меньшинства",
+    "description": "Чувствуют маргинализацию, ищут представительства и справедливости.",
+    "size": 6,
+    "engagement": 8,
+    "loyalty": 6,
+    "cost": { "budget": 2, "time": 2, "trust": 1 },
+    "synergies": [
+      { "withCard": "trg_injustice", "bonus": 3 },
+      { "withCard": "nar_representation", "bonus": 3 },
+      { "withCard": "trg_identity", "bonus": 2 },
+      { "withCard": "chn_grassroots", "bonus": 2 }
+    ],
+    "vulnerabilities": {
+      "discrimination": 3,
+      "representation_hunger": 2,
+      "community_solidarity": 2
+    },
+    "effect": "Сильно мобилизуются вокруг идентичности",
+    "specialAbility": "Кампании идентичности получают +3 силы"
+  },
+  {
+    "id": "aud_tech_workers",
+    "type": "audience",
+    "name": "IT-специалисты",
+    "description": "Технически грамотны, скептичны к традиционным институтам, либертарианские взгляды.",
+    "size": 5,
+    "engagement": 7,
+    "loyalty": 5,
+    "cost": { "budget": 3, "time": 2, "trust": 0 },
+    "synergies": [
+      { "withCard": "nar_innovation", "bonus": 3 },
+      { "withCard": "chn_social_media", "bonus": 2 },
+      { "withCard": "nar_free_market", "bonus": 2 }
+    ],
+    "antiSynergies": [
+      { "withCard": "nar_tradition", "penalty": 2 },
+      { "withCard": "chn_state_tv", "penalty": 2 }
+    ],
+    "vulnerabilities": {
+      "disruption_appeal": 2,
+      "meritocracy_belief": 2
+    },
+    "effect": "Ценят инновации и свободу",
+    "specialAbility": "Иммунитет к традиционной пропаганде"
+  },
+  {
+    "id": "aud_apathetic",
+    "type": "audience",
+    "name": "Аполитичные граждане",
+    "description": "Не интересуются политикой, фокусируются на личной жизни, трудно мобилизовать.",
+    "size": 10,
+    "engagement": 2,
+    "loyalty": 3,
+    "cost": { "budget": 1, "time": 1, "trust": 0 },
+    "synergies": [
+      { "withCard": "trg_entertainment", "bonus": 3 },
+      { "withCard": "chn_entertainment", "bonus": 3 }
+    ],
+    "antiSynergies": [
+      { "withCard": "nar_expertise", "penalty": 2 }
+    ],
+    "vulnerabilities": {
+      "low_information": 3,
+      "entertainment_focus": 2
+    },
+    "effect": "Самая многочисленная группа, но очень пассивна",
+    "specialAbility": "Легко забывают (длительность кампаний -1 раунд)"
+  }
+]
